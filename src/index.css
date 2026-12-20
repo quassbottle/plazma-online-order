@@ -1,0 +1,73 @@
+@import "@fontsource-variable/inter";
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-background: #fff;
+  --color-foreground: #181918;
+  --color-muted: #606260;
+
+  --color-primary: #ffce26;
+  --color-primary-foreground: #181918;
+
+  --color-surface: #f1f2f1;
+  --color-surface-strong: #e8eae9;
+  --color-surface-hover: #f6f7f6;
+
+  --color-border: #dddfde;
+  --color-border-strong: #c8cbc9;
+  --color-divider: #ccc;
+
+  --color-warning: #965000;
+  --color-warning-surface: #ffefd6;
+
+  --color-placeholder: #727887;
+  --color-icon-muted: #8088a0;
+  --color-table-heading: #333;
+
+  --color-primary-hover: #e0b522;
+  --color-primary-active: #cca51e;
+  --color-focus: var(--color-foreground);
+
+  --color-header: var(--color-foreground);
+  --color-header-foreground: var(--color-background);
+
+  /* Typography */
+  --font-sans: "Inter Variable", Arial, sans-serif;
+
+  --text-display: clamp(2.125rem, 4vw, 3.75rem);
+  --text-caption: 0.8125rem;
+  --text-price: 2.5rem;
+  --text-price-compact: 2rem;
+  --text-summary-compact: 0.9375rem;
+  --text-summary: 1.0625rem;
+  --text-brand: 1.4375rem;
+  --text-step: 0.6875rem;
+
+  --font-weight-book: 450;
+  --font-weight-heading: 520;
+  --font-weight-emphasis: 550;
+  --font-weight-strong: 570;
+  --font-weight-section: 610;
+  --font-weight-brand: 720;
+
+  --leading-heading: 1.13;
+  --leading-body: 1.48;
+  --leading-product: 1.45;
+  --leading-caption: 1.46;
+
+  --tracking-heading: -0.045em;
+  --tracking-body: -0.012em;
+  --tracking-brand: -0.06em;
+
+  /* Layout */
+  --breakpoint-tablet: 801px;
+  --breakpoint-desktop: 1051px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans
+      text-sm leading-body tracking-body tabular-nums;
+  }
+}
