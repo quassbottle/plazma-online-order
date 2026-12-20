@@ -28,7 +28,10 @@ export const OrderPage = ({ orderId, footer }: OrderPageProps) => {
   return (
     <PageLayout buyerName={order.payer.name} footer={footer}>
       <title>{`Заявка № ${order.id} · Комплект`}</title>
-      <div className="pt-6 tablet:pt-10.5">
+      <div className="pt-4 tablet:pt-6">
+        <p className="mb-3 text-xs text-muted tablet:mb-4 tablet:text-sm">
+          Кабинет покупателя <span className="mx-1.5" aria-hidden="true">/</span> Заявка № {order.id}
+        </p>
         <OrderHeading orderId={order.id} status={order.status} />
         <OrderOverview order={order} subtotal={subtotal} />
         <OrderPositions positions={order.positions} subtotal={subtotal} showOffers={order.status !== "received"} />
